@@ -40,6 +40,11 @@ app.include_router(recommendations.router)
 app.include_router(user.router)
 
 
+@app.api_route("/", methods=["GET", "HEAD"])
+def root():
+    return {"status": "ok", "service": "viewmore-api"}
+
+
 @app.get("/health")
 def health_check():
     return {"status": "ok", "service": "viewmore-api"}
