@@ -1,0 +1,11 @@
+{
+  "name": "viewmore",
+  "private": true,
+  "scripts": {
+    "dev": "node dev.mjs"
+  },
+  "dependencies": {
+    "@neon/config": "^1.14.13",
+    "@neon/env": "^2.1.16"
+  }
+}
